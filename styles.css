@@ -173,7 +173,7 @@ button:active {
 /* ตัวจับเวลาในระหว่างเล่น */
 .timer-display {
   font-family: 'alarm clock', sans-serif;
-  font-size: 55px;
+  font-size: 100px;
   margin-top: 10px;
   color: #333;
 }
